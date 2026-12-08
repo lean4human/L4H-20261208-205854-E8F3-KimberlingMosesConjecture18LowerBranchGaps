@@ -9,5 +9,34 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-205854-E8F3-KimberlingMosesConjecture18LowerBranchGaps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Put $s_i=b_{3i+1}$ for $i\\ge 0$ and let $L=\\{i\\ge 0:s_i=4i+2\\}$. Prove that the set of gaps between consecutive elements of $L$ is exactly\n$$\n\\{j-i:i,j\\in L,\\ i<j,\\ L\\cap(i,j)=\\varnothing\\}=\\{1,2,3,4,5\\}.\n$$\nThe zero-based indices begin $1,5,7,10,13,14,17,\\ldots$. The printed list $2,6,8,11,14,15,18,\\ldots$ uses the one-based positions returned by Mathematica's Position, which give the same gaps.",
+          "title": "Kimberling–Moses Conjecture 18 on gaps between lower-branch indices",
+          "value": "This determines exactly how far apart the indices selecting the smaller of the two possible middle terms can be. The gap bound and the occurrence of each allowed gap describe local spacing in a sequence defined using the advanced subscript $2n$."
+        },
+        "zh": {
+          "statement": "对 $i\\ge 0$ 令 $s_i=b_{3i+1}$，并令 $L=\\{i\\ge 0:s_i=4i+2\\}$。证明 $L$ 中相邻元素的间距集合恰为\n$$\n\\{j-i:i,j\\in L,\\ i<j,\\ L\\cap(i,j)=\\varnothing\\}=\\{1,2,3,4,5\\}.\n$$\n从零起算的下标依次为 $1,5,7,10,13,14,17,\\ldots$。原文列出的 $2,6,8,11,14,15,18,\\ldots$ 是 Mathematica 的 Position 返回的从一开始的列表位置，两列的相邻间距相同。",
+          "title": "Kimberling–Moses 猜想 18（下分支下标的相邻间距）",
+          "value": "这个猜想刻画中间项取两个可选值中较小者时，相邻下标的全部可能间距。间距的上界和每种间距的实际出现，描述了含超前下标 $2n$ 的互补数列的局部结构。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Clark Kimberling",
+          "Peter J. C. Moses"
+        ],
+        "locator": "Journal of Integer Sequences 24 (2021), Article 21.3.3, §5, Conjecture 18, printed p. 15. Read with Theorem 17 on pp. 13–14 and Program 7.4 on p. 19.",
+        "path": "README.md",
+        "prior_credit": "Kimberling and Moses posed the conjecture and reported finite computations in 2021. Their Theorem 17 paraphrases Ilya Bogdanov's 2019 argument on MathOverflow for the block bounds. Clark Kimberling's OEIS A304800 table gives further finite data for the complement.",
+        "revision": "fbfc7becc418d34a1a34ccd9b8ee41723d4a3fc5",
+        "sha256": "87e9a7cbb97c97f89f85098790f30a9a6185dc01a44e3e7a46e635311d0817a4"
+      },
+      "state": "preparing",
+      "target_digest": "8ca50d055f2a105e265f321b426ecd282cb74e4d72c85993107c7f0bc81e344a"
+    }
+  }
 }
