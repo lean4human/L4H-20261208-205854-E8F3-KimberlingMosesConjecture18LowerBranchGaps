@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero belongs to the domain, and value zero is excluded from each range.",
+      "clause": "positive-complementary-sequences",
+      "conclusion": "The assertion applies to every pair satisfying these conditions and the recurrence.",
+      "definitions": "The two functions enumerate positive integers in strictly increasing order.",
+      "dependencies": "The convention appears in Section 1, printed page 2, and applies in Theorem 17.",
+      "hypotheses": "Positivity, StrictMono, disjoint ranges and full coverage encode complementation.",
+      "nonvacuity": "The independently compiled proof constructs complementary sequences with these properties.",
+      "quantifiers": "The sequences start at zero. Every positive integer is tested for coverage.",
+      "scope_and_credit": "These are the complementary enumerations defined by Kimberling and Moses.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n=0 both terms equal 1, so a 0 = 2.",
+      "clause": "initial-value-and-equation",
+      "conclusion": "These conditions select the recurrence of Section 5.",
+      "definitions": "The advanced index is twice n, and the two terms of b are added.",
+      "dependencies": "The initial value and equation appear at the start of Theorem 17, printed page 13.",
+      "hypotheses": "The initial value is b 0 = 1 and the equation has zero offset.",
+      "nonvacuity": "The constructed pair satisfies the equation at every index and has b 0 = 1.",
+      "quantifiers": "The equation holds for every natural n, including n=0.",
+      "scope_and_credit": "This is the recurrence studied by Kimberling and Moses in Section 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The table starts with i=0, and Position reports i+1. The first selected index i=1 gives s_i=6 and is reported at position 2.",
+      "clause": "lower-branch",
+      "conclusion": "The equality selects precisely the entries with residue 2 modulo 4 in Program 7.4.",
+      "definitions": "The lower-branch test is b (3*i+1) = 4*i+2. Theorem 17 puts the middle term at 4*i+2 or 4*i+3.",
+      "dependencies": "Theorem 17, equation (16) and the table and residue test in Program 7.4 identify the branch.",
+      "hypotheses": "The test uses the sequence b from the given complementary pair.",
+      "nonvacuity": "The reproduced list starts at indices 1, 5, 7, 10, 13, 14, 17.",
+      "quantifiers": "Membership is defined for every natural i.",
+      "scope_and_credit": "Kimberling and Moses published the branch selection. Their Theorem 17 paraphrases Ilya Bogdanov’s 2019 argument for the block bounds.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Translation by one preserves differences and consecutiveness. Consecutive integer endpoints have an empty intermediate interval.",
+      "clause": "consecutive-gaps",
+      "conclusion": "The gap predicate describes exactly the consecutive differences of selected indices.",
+      "definitions": "The endpoint equalities require membership in L. The intermediate inequalities exclude another member, and d equals the difference j−i.",
+      "dependencies": "Program 7.4 takes Differences of the ordered one-based positions.",
+      "hypotheses": "The strict order makes natural subtraction the positive integer difference.",
+      "nonvacuity": "The selected indices 13 and 14 give a gap of 1.",
+      "quantifiers": "The endpoints satisfy i<j, and the intermediate test applies to every natural k strictly between them.",
+      "scope_and_credit": "These are the differences named in Conjecture 18, printed page 15.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero and lengths at least six are excluded. Both 1 and 5 occur.",
+      "clause": "exact-gap-set",
+      "conclusion": "The forward implication excludes all other distances. The reverse implication supplies an occurrence for every listed distance.",
+      "definitions": "The natural interval 1≤d≤5 is the set of the five listed lengths.",
+      "dependencies": "Theorem 17 and Program 7.4 identify the index set. The independently compiled Lean proof establishes both inclusions over all natural indices.",
+      "hypotheses": "The conditions on the sequences are those of the Section 5 recurrence.",
+      "nonvacuity": "The independently checked endpoints for lengths 1 to 5 are (13,14), (5,7), (7,10), (1,5) and (68,73).",
+      "quantifiers": "The claim holds for every complementary pair and every natural gap length.",
+      "scope_and_credit": "Kimberling and Moses posed the conjecture in 2021. The following sentence recording a finite cutoff and Conjecture 19 on the limiting proportion address separate statements.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0278ef31aef36626a1100b21cc198b79dbcbbb5d41d5f5a9e3e8525027f90b19",
+  "repository": "lean4human/L4H-20261208-205854-E8F3-KimberlingMosesConjecture18LowerBranchGaps",
+  "reviewer_operation": "site-review--PuNB53t0IDnwUJDKyiWQJweV5ftW5LwSVtHAgCxH48",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section 1 defines complementary sequences. Theorem 17 gives the recurrence, initial value and the two possible middle entries. Equation (16) and Program 7.4 determine the lower-branch indices up to translation by one. Conjecture 18 gives the exact set of consecutive differences, captured by the biconditional for every d. The cutoff of 111 is a finite program observation following the conjecture. The next conjecture asks for a limiting proportion. Kimberling and Moses are the authors of the conjecture and Bogdanov supplied the separate block-bound argument.",
+  "source_digest": "87e9a7cbb97c97f89f85098790f30a9a6185dc01a44e3e7a46e635311d0817a4",
+  "target_id": "proposition"
+}
