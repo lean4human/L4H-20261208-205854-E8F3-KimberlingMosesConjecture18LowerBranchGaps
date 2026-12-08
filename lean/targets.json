@@ -24,6 +24,30 @@
           "value": "这个猜想刻画中间项取两个可选值中较小者时，相邻下标的全部可能间距。间距的上界和每种间距的实际出现，描述了含超前下标 $2n$ 的互补数列的局部结构。"
         }
       },
+      "review": {
+        "boundary_cases": "The sequence indices start at 0, the first selected index is 1, and the first Position result is 2. Strictly ordered endpoints exclude a zero gap.",
+        "correspondence": {
+          "conclusion": "The set of differences between consecutive lower-branch indices is exactly {1,2,3,4,5}.",
+          "correspondence": "Theorem 17 makes residue 2 modulo 4 equivalent to selecting the smaller middle entry. Program 7.4 forms the table starting at zero and Position returns i+1. Translation by one preserves gaps and consecutiveness.",
+          "definitions": "The Lean structure specifies the increasing positive complementary enumerations. The gap predicate uses the lower-branch equality and excludes any selected index strictly between its endpoints.",
+          "hypotheses": "The increasing positive ranges partition the positive integers, b starts at 1, and a_n=b_n+b_(2n) for all n≥0.",
+          "reviewer": "site-review--PuNB53t0IDnwUJDKyiWQJweV5ftW5LwSVtHAgCxH48",
+          "scope": "The full unbounded gap assertion of Conjecture 18. The note about the finite cutoff 111 and Conjecture 19’s density assertion are distinct.",
+          "source_statement": "Journal of Integer Sequences 24 (2021), Article 21.3.3, Section 5, Conjecture 18 on printed page 15, read with Theorem 17, equation (16) and Program 7.4."
+        },
+        "dependencies": "The target imports Mathlib.Order.Monotone.Basic. Theorem 17 and Program 7.4 establish the interpretation of the source.",
+        "domains": "All sequence indices and gap lengths are natural numbers. The sequences take positive integer values.",
+        "evidence": {
+          "audit_sha256": "c4f6fa1bc0e22902e2ba2918c0cf9864fbccb3017fdcf4052ae2ba828e31f01e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0278ef31aef36626a1100b21cc198b79dbcbbb5d41d5f5a9e3e8525027f90b19"
+        },
+        "nonvacuity": "The independently compiled proof constructs the pair and exhibits all five gap lengths.",
+        "preparer": "site-publication-fbfc7becc418d34a1a34ccd9b8ee41723d4a3fc5",
+        "reviewer": "site-review--PuNB53t0IDnwUJDKyiWQJweV5ftW5LwSVtHAgCxH48",
+        "source_sha256": "87e9a7cbb97c97f89f85098790f30a9a6185dc01a44e3e7a46e635311d0817a4",
+        "target_digest": "8ca50d055f2a105e265f321b426ecd282cb74e4d72c85993107c7f0bc81e344a"
+      },
       "source": {
         "authors": [
           "Clark Kimberling",
@@ -35,7 +59,7 @@
         "revision": "fbfc7becc418d34a1a34ccd9b8ee41723d4a3fc5",
         "sha256": "87e9a7cbb97c97f89f85098790f30a9a6185dc01a44e3e7a46e635311d0817a4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8ca50d055f2a105e265f321b426ecd282cb74e4d72c85993107c7f0bc81e344a"
     }
   }
